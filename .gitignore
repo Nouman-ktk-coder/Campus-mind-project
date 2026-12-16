@@ -1,8 +1,33 @@
-node_modules/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# secrets
 .env
 .env.local
-uploads/
-chroma-data/
+legacy-node/.env
+
+# generated (rebuild with: python -m documind.cli ingest / eval)
+data/processed/
+data/index/
+data/cache/
+reports/run_*/
+reports/latest/
+reports/robustness/
+
+# source documents: commit only if they are public and you are allowed to redistribute them
+data/raw/*
+!data/raw/.gitkeep
+
+# legacy Node app
+legacy-node/node_modules/
+legacy-node/frontend/node_modules/
+legacy-node/uploads/
+legacy-node/chroma-data/
+
 *.log
 .DS_Store
 Thumbs.db

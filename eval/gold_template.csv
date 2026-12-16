@@ -1,0 +1,3 @@
+id,question,answerable,gold_answer,gold_doc,gold_pages,evidence,category,reviewed,notes
+q001,"(example) How many lectures can I miss before I'm barred from the final?",yes,"(the answer exactly as the document states it)",handbooks/your_handbook.pdf,12,"(a verbatim quote of up to 30 words from page 12 that contains the answer)",attendance,no,"replace this row"
+q002,"(example) Is there a discount on the bus pass for students?",no,,,,,transport,no,"unanswerable: no document covers it; the correct behaviour is to abstain"
